@@ -1,0 +1,5 @@
+vendor
+.vscode
+workerman.log
+workerman.start.php.pid
+node_modules
