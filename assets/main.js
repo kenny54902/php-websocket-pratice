@@ -10,7 +10,7 @@ class WebSocketConnection {
     }
 
     connect() {
-        this.ws = new WebSocket('ws://127.0.0.1:6161');
+        this.ws = new WebSocket('wss://ws-test.aurahehexd.cc/ws');
         this.appendLog(`${this.el.id} ws connected`);
 
         this.ws.onmessage = (e) => {

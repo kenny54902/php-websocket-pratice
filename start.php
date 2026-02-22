@@ -17,7 +17,7 @@ use function DI\autowire;
 
 date_default_timezone_set('Asia/Taipei');
 
-$worker = new Worker('websocket://0.0.0.0:6161');
+$worker = new Worker('websocket://127.0.0.1:6161');
 $worker->onWorkerStart = function ($worker) {
     $builder = new ContainerBuilder();
     $builder->addDefinitions(
